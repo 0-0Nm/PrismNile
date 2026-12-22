@@ -37,9 +37,9 @@ jobs:
               assert run.returncode==0 and b'data-checked="passed"' in run.stdout, size
               print('Passed',size)
           PY
-          cp index.html PrismNile-08.html
-          sha256sum PrismNile-08.html
+          cp index.html PrismNile-31.html
+          sha256sum PrismNile-31.html
       - uses: actions/upload-artifact@v4
         with:
-          name: PrismNile-08
-          path: PrismNile-08.html
+          name: PrismNile-31
+          path: PrismNile-31.html
