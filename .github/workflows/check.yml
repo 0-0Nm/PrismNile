@@ -1,0 +1,45 @@
+name: Web check
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check inline JS and UI in headless Chrome
+        run: |
+          set -eu
+          node -e "new Function(require('fs').readFileSync('index.html','utf8').split('<script>')[1].split('</script>')[0])"
+          python3 - <<'PY'
+          from pathlib import Path
+          import subprocess
+          s=Path('index.html').read_text()
+          check='''<script>
+          document.getElementById('menu').click();
+          document.querySelector('#time8 button:nth-child(2)').click();
+          document.querySelector('#maps8 button:nth-child(3)').click();
+          if(document.getElementById('timing').value!=='inc'||document.getElementById('preset').selectedIndex!==2||document.querySelectorAll('#maps8 button').length!==5)throw Error('selection');
+          if([...document.querySelectorAll('select')].some(x=>!x.hidden))throw Error('native select');
+          document.querySelector('[data-tab=angle]').click();
+          if(document.querySelectorAll('#banks em').length!==3)throw Error('camera');
+          for(let i=0;i<6;i++){skin=i;draw(100);if(!ctx.getImageData(Math.floor(cv.width/2),Math.floor(cv.height/2),1,1).data[3])throw Error('empty board')}
+          document.body.dataset.checked='passed';
+          </script>'''
+          p=Path('check.html');p.write_text(s.replace('</html>',check+'</html>'))
+          for size in ['390,844','1440,900']:
+              run=subprocess.run(['google-chrome','--headless=new','--disable-gpu','--no-first-run','--force-prefers-reduced-motion','--window-size='+size,'--virtual-time-budget=3000','--dump-dom',p.resolve().as_uri()],capture_output=True,timeout=45)
+              assert run.returncode==0 and b'data-checked="passed"' in run.stdout, size
+              print('Passed',size)
+          PY
+          cp index.html PrismNile-08.html
+          sha256sum PrismNile-08.html
+      - uses: actions/upload-artifact@v4
+        with:
+          name: PrismNile-08
+          path: PrismNile-08.html
