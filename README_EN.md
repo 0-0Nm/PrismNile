@@ -4,7 +4,7 @@
 
 A laser chess and optics puzzle game by [0-0Nm](https://github.com/0-0Nm). Turn a mirror and you might send a beam straight at the enemy king—or open a path to your own.
 
-**[Download for Android (APK)](https://raw.githubusercontent.com/0-0Nm/PrismNile/97579f9759ebfaca610e53937e9887e1843c3914/PrismNile-60.apk) · [Download the single-file web version (HTML)](https://raw.githubusercontent.com/0-0Nm/PrismNile/97579f9759ebfaca610e53937e9887e1843c3914/index.html)**
+**[Download for Android (APK)](https://github.com/0-0Nm/PrismNile/releases/download/v60/PrismNile-60.apk) · [Download the single-file web version (HTML)](https://github.com/0-0Nm/PrismNile/releases/download/v60/PrismNile-60.html)**
 
 If your browser displays the source code, save it as `PrismNile-60.html` and open it in a recent version of Chrome. Both editions support English and Simplified Chinese. Solo and pass-and-play games work offline. Remote matches require an internet connection.
 
@@ -69,5 +69,5 @@ These works came up in development discussions or are suggested for further read
 
 ```text
 bdd92dfc6c9bfc03cb4cd75e3a708ccb3d0b87a3a13316449f2477ddea63107a  PrismNile-60.apk
-f1c7d68f3db026793956e6d16e63bc61f6e861e2f1a074e8438f2d27510911b0  index.html
+f1c7d68f3db026793956e6d16e63bc61f6e861e2f1a074e8438f2d27510911b0  PrismNile-60.html
 ```

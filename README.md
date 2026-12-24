@@ -4,7 +4,7 @@
 
 [0-0Nm](https://github.com/0-0Nm) 制作的激光棋与光学解谜游戏。转动一面镜子，既可能把光引向对方的王，也可能让自己的防线露出缺口。
 
-**[下载 Android 版（APK）](https://raw.githubusercontent.com/0-0Nm/PrismNile/97579f9759ebfaca610e53937e9887e1843c3914/PrismNile-60.apk) · [下载单文件网页版（HTML）](https://raw.githubusercontent.com/0-0Nm/PrismNile/97579f9759ebfaca610e53937e9887e1843c3914/index.html)**
+**[下载 Android 版（APK）](https://github.com/0-0Nm/PrismNile/releases/download/v60/PrismNile-60.apk) · [下载单文件网页版（HTML）](https://github.com/0-0Nm/PrismNile/releases/download/v60/PrismNile-60.html)**
 
 网页版如果显示源码，请另存为 `PrismNile-60.html`，用新版 Chrome 打开。两版都支持中英文。单人和同屏玩法可离线使用，远程对弈需要联网。
 
@@ -69,5 +69,5 @@
 
 ```text
 bdd92dfc6c9bfc03cb4cd75e3a708ccb3d0b87a3a13316449f2477ddea63107a  PrismNile-60.apk
-f1c7d68f3db026793956e6d16e63bc61f6e861e2f1a074e8438f2d27510911b0  index.html
+f1c7d68f3db026793956e6d16e63bc61f6e861e2f1a074e8438f2d27510911b0  PrismNile-60.html
 ```
