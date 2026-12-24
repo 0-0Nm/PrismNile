@@ -2,9 +2,11 @@
 
 [简体中文](./README.md) · **English**
 
-A laser chess and optics puzzle game by [0-0Nm](https://github.com/0-0Nm). Turn a mirror and you might send a beam straight at the enemy king—or open a path to your own.
+<p align="center"><a href="./media/en/poster.jpg"><img src="./media/en/banner.jpg" width="100%" alt="Eclipse · One turn. A kingdom falls. Open the full poster"></a></p>
 
 **[Download for Android (APK)](https://github.com/0-0Nm/PrismNile/releases/download/v60/PrismNile-60.apk) · [Download the single-file web version (HTML)](https://github.com/0-0Nm/PrismNile/releases/download/v60/PrismNile-60.html)**
+
+A laser chess and optics puzzle game by [0-0Nm](https://github.com/0-0Nm). Turn a mirror and you might send a beam straight at the enemy king—or open a path to your own.
 
 If your browser displays the source code, save it as `PrismNile-60.html` and open it in a recent version of Chrome. Both editions support English and Simplified Chinese. Solo and pass-and-play games work offline. Remote matches require an internet connection.
 
@@ -12,15 +14,46 @@ If your browser displays the source code, save it as `PrismNile-60.html` and ope
 
 Switch between activities under **Settings → Mode**.
 
-- **Laser chess**: Play against the AI, share a device with a friend, or invite someone online. Start with one of five standard setups. Trace the beam before deciding whether to move, rotate a piece, or fire. In timed matches, the clock keeps running in the background.
-- **Optics puzzles**: Start with 60 classic rotation puzzles, then try 120 advanced placement puzzles and 120 optimal-solution challenges. Some boards appear in multiple sets with different goals. Optimal solutions are judged by how many mirrors from the tray remain on the board at the end.
-- **Workshop**: Build boards from 4×4 to 10×8 with light sources, mirrors, gates, and targets. Playtest your design and share it as JSON. Press and hold the verification button to toggle deeper analysis. The search has a time limit, so a puzzle may still be solvable even if the solver finds no solution.
+**Laser chess**: Play against the AI, share a device with a friend, or invite someone online. Start with one of five standard setups. Trace the beam before deciding whether to move, rotate a piece, or fire. In timed matches, the clock keeps running in the background.
+
+<img src="./media/mirrors.jpg" width="620" alt="A single mirror, a double mirror and a splitter, left to right.">
+
+From left to right: the **single mirror** reflects on its bright side but is lost on a hit from behind. The **double mirror** reflects on both sides. The optional **splitter** sends one beam straight through and reflects another.
+
+### Try a puzzle: turn just one mirror
+
+The beam starts at the lower left and travels right. The red line shows its current path. Which mirror would you turn 90° to light the gold star: **A** or **B**?
+
+<img src="./media/puzzle.jpg" width="520" alt="The beam turns right at A and down at B. The star is directly above B.">
+
+<details>
+<summary>Reveal the answer and trace the beam</summary>
+
+**Turn B.** A already sends the beam to the correct column. Turn B from `＼` to `／` to reflect the light up to the star.
+
+<img src="./media/answer.jpg" width="520" alt="After B rotates, the teal beam turns upward and hits the star.">
+
+</details>
+
+**Optics puzzles**: Start with 60 classic rotation puzzles, then try 120 advanced placement puzzles and 120 optimal-solution challenges. Some boards appear in multiple sets with different goals. Optimal solutions are judged by how many mirrors from the tray remain on the board at the end.
+
+**Workshop**: Build boards from 4×4 to 10×8 with light sources, mirrors, gates, and targets. Playtest your design and share it as JSON. Press and hold the verification button to toggle deeper analysis. The search has a time limit, so a puzzle may still be solvable even if the solver finds no solution.
 
 ## Replays and custom setups
 
 Use the Royal Archive to replay matches, save favorites, and review your results. The showcase displays your highest medal in each series. The Hall of Honors keeps your full progress across all 48 medals. To explore a new opening, create a custom setup and compare evaluations before and after each adjustment. A high score is not proof of a forced win.
 
 There’s also an Easter egg hidden in the game.
+
+## A pocket guide to Eclipse
+
+Four panels, two sides. Start with your first duel, then flip over for a puzzle, the workshop and replays. **Select the brochure to read the eight-page PDF.**
+
+<p align="center"><a href="./media/en/guide.pdf"><img src="./media/en/fold.jpg" width="640" alt="Front and back of the Eclipse accordion brochure"></a></p>
+
+[Full poster](./media/en/poster.jpg) · [Front](./media/en/front.jpg) · [Back](./media/en/reverse.jpg) · [Eight-page PDF](./media/en/guide.pdf) · [Interactive bilingual guide](./media/PrismNile-Guide.html)
+
+For the interactive guide, select **Download raw file** on the file page, then open the saved HTML in a browser. Switch to English, swipe through the panels, or choose **Unfold** and tap a panel to read it.
 
 ## Online play and local saves
 
