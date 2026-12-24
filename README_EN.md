@@ -72,6 +72,14 @@ You can manage your local account and records under **Settings → About**. Expo
 | Production model (as credited in the game) | GPT 6.3 Astra |
 | Graphics and sound | Canvas 2D projection, procedurally drawn pieces, and locally synthesized audio |
 
+### Special sponsor · 智纽 API Platform
+
+I started building Eclipse as a hobby. To my surprise, the owner of 智纽 reimbursed me **CNY 88.80** in development costs. Thank you for the support!
+
+[Explore the API relay (direct link, no referral)](https://ai.apizn.com/) · [Sign up with my referral link (aff)](https://ai.apizn.com/sign-up?aff=gsVo)
+
+Use the direct link if you just want to explore. If you choose the referral link, I may earn a reward when you sign up. You don’t need a 智纽 account to play Eclipse.
+
 ### Inspirations and acknowledgments
 
 Laser chess design credits go to **FACTOR 10 Design, Luke, and Michael**. The board game draws inspiration from *Khet: The Laser Game* by Innovention Toys and *Laser Chess* by ThinkFun. *Laser Maze* inspired the optics puzzles.

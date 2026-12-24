@@ -72,6 +72,14 @@
 | 制作模型（游戏内署名） | GPT 6.3 Astra |
 | 画面与声音 | Canvas 2D 几何投影、程序绘制的棋子、本地合成音频 |
 
+### 特别赞助 · 智纽 API 平台
+
+《日蚀》本来只是我出于兴趣做的游戏，没想到智纽的老板帮我报销了 **88.8 元**开发费用。谢谢这份意外的支持！
+
+[了解智纽 API 中转站（官网直达，不含 aff）](https://ai.apizn.com/) · [通过我的邀请链接注册（含 aff）](https://ai.apizn.com/sign-up?aff=gsVo)
+
+想了解平台，直接逛官网就好。愿意支持我的话，也可以用邀请链接注册，我可能会获得推荐奖励。游玩《日蚀》无需注册智纽。
+
 ### 原作与致谢
 
 激光象棋设计致谢 **FACTOR 10 Design、Luke 与 Michael**。对弈玩法的灵感来自 Innovention Toys 的 *Khet: The Laser Game* 和 ThinkFun 的 *Laser Chess*，光路解谜参考了 *Laser Maze*。
